@@ -1,0 +1,348 @@
+.section {
+  padding-block: var(--section-pad);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 36px;
+  padding-bottom: clamp(24px, 3.5vw, 40px);
+  border-bottom: 1px solid var(--line);
+}
+
+.heading {
+  margin-top: 10px;
+  font-size: clamp(2.2rem, 5vw, 4.2rem);
+  font-weight: 500;
+  letter-spacing: -0.042em;
+  line-height: 0.98;
+}
+
+.sub {
+  max-width: 40ch;
+  color: var(--ink-secondary);
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+/* Flagship Spreads (01 Reprism & 02 Jobloom) */
+.flagshipSpread {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: clamp(28px, 4.5vw, 60px);
+  align-items: center;
+  padding-block: clamp(40px, 5.5vw, 72px);
+}
+
+.flagshipSpread + .flagshipSpread {
+  border-top: 1px solid var(--line-soft);
+}
+
+.flagshipReversed {
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+}
+
+.flagshipReversed .infoCol {
+  order: 2;
+}
+
+.flagshipReversed .visualCol {
+  order: 1;
+}
+
+.infoCol {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.metaRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+}
+
+.bigNum {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.statusTag {
+  color: var(--accent);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+}
+
+.statusDeployed {
+  color: var(--ink-secondary);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+}
+
+.title {
+  font-size: clamp(2.2rem, 4.4vw, 3.8rem);
+  font-weight: 500;
+  letter-spacing: -0.042em;
+  line-height: 0.98;
+}
+
+.titleLink {
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.titleLink:hover {
+  color: var(--accent);
+}
+
+.subtitle {
+  margin-top: 8px;
+  font-size: 0.96rem;
+  color: var(--ink-secondary);
+}
+
+.summary {
+  color: var(--ink-body);
+  font-size: 1.02rem;
+  line-height: 1.68;
+  max-width: 50ch;
+}
+
+.keyPoints {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 6px;
+  font-size: 0.94rem;
+  color: var(--ink);
+}
+
+.keyPoints li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.keyPoints li::before {
+  content: "";
+  width: 10px;
+  height: 1px;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.stackLine {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-secondary);
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+  padding-top: 6px;
+}
+
+.caseBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border: 1px solid var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  transition: background var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.caseBtn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0b0b0c;
+}
+
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-body);
+  padding-block: 6px;
+  border-bottom: 1px solid transparent;
+  transition: color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.textLink:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.visualCol {
+  width: 100%;
+}
+
+/* 03 IncidentFlow */
+.featuredBand {
+  display: grid;
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  gap: clamp(28px, 4.5vw, 56px);
+  align-items: center;
+  padding-block: clamp(40px, 5vw, 68px);
+  border-top: 1px solid var(--line-soft);
+}
+
+.featuredTitle {
+  font-size: clamp(1.9rem, 3.4vw, 2.9rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+/* Additional Projects: quieter archive */
+.archiveWrap {
+  padding-top: clamp(48px, 6vw, 72px);
+}
+
+.archiveHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+  margin-bottom: 16px;
+}
+
+.archiveTitle {
+  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.ledger {
+  border-top: 1px solid var(--line);
+}
+
+.ledgerRow {
+  display: grid;
+  grid-template-columns: 44px minmax(190px, 1fr) minmax(0, 1.7fr) auto;
+  gap: 12px 28px;
+  align-items: baseline;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line-soft);
+  transition: background var(--dur-fast) var(--ease),
+    padding-inline var(--dur-fast) var(--ease);
+}
+
+.ledgerRow:hover {
+  background: var(--bg-secondary);
+  padding-inline: 12px;
+}
+
+.ledgerNum {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent);
+}
+
+.ledgerName {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.ledgerName:hover {
+  color: var(--accent);
+}
+
+.ledgerCat {
+  display: block;
+  margin-top: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-secondary);
+}
+
+.ledgerDesc {
+  color: var(--ink-body);
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+.ledgerMeta {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-secondary);
+}
+
+.ledgerLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 14px;
+  white-space: nowrap;
+}
+
+@media (max-width: 960px) {
+  .flagshipSpread,
+  .flagshipReversed,
+  .featuredBand {
+    grid-template-columns: 1fr;
+  }
+
+  .flagshipReversed .infoCol,
+  .flagshipReversed .visualCol {
+    order: initial;
+  }
+
+  .ledgerRow {
+    grid-template-columns: 38px 1fr;
+    gap: 8px 16px;
+  }
+
+  .ledgerDescWrap,
+  .ledgerLinks {
+    grid-column: 2 / -1;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 560px) {
+  .ledgerRow {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .ledgerDescWrap,
+  .ledgerLinks {
+    grid-column: auto;
+  }
+
+  .ledgerRow:hover {
+    padding-inline: 8px;
+  }
+}

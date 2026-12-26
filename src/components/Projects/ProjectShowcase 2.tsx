@@ -17,12 +17,23 @@ const GithubIcon = ({ size = 16 }: { size?: number }) => (
 
 const PROJECTS = [
   {
+    title: "Reprism",
+    role: "Browser Bug Reporting & Verification Platform",
+    badge: "In Progress",
+    badgeType: "flagship",
+    description: "A developer-focused platform that captures interaction timelines, screenshots, console errors, and failed network requests via a Chrome extension into structured, shareable bug reports with automated Playwright fix verification.",
+    tech: ["TypeScript", "Next.js", "React", "Chrome Extension (MV3)", "Supabase", "PostgreSQL", "Playwright", "Docker"],
+    github: "https://github.com/shouryatuhar/Reprism",
+    live: null,
+    VizComponent: null
+  },
+  {
     title: "Jobloom",
     role: "Distributed Job Orchestration Platform",
-    badge: "Flagship Project",
+    badge: "In Progress",
     badgeType: "flagship",
-    description: "A background job orchestration platform currently supporting reliable HTTP task execution via PostgreSQL state management. Engineered to scale into distributed workers with heartbeats, worker leases, exponential backoff, and priority scheduling.",
-    tech: ["Go", "PostgreSQL", "Next.js", "Redis", "Distributed Systems"],
+    description: "A distributed job orchestration platform that queues, schedules, prioritizes, dispatches, monitors, and retries background tasks across multiple concurrent workers with leases, heartbeats, crash recovery, dead-letter queues, and DAG workflows.",
+    tech: ["Java 21", "Spring Boot", "React", "TypeScript", "PostgreSQL", "Flyway", "Redis Streams", "Docker"],
     github: "https://github.com/shouryatuhar/jobloom",
     live: null,
     VizComponent: JobloomViz

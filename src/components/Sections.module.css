@@ -1,0 +1,432 @@
+/* ==========================================================================
+   EXPERIENCE · ABOUT · NOTES · CONTACT & FOOTER
+   ========================================================================== */
+
+.section {
+  padding-block: var(--section-pad);
+}
+
+.sectionAlt {
+  padding-block: var(--section-pad);
+  background: var(--bg-secondary);
+}
+
+.sectionTitle {
+  margin-top: 10px;
+  font-size: clamp(2rem, 4.4vw, 3.6rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+/* ---------- Experience (compact, confident) ---------- */
+.experienceBand {
+  padding-block: clamp(48px, 6vw, 76px);
+  border-top: 1px solid var(--line);
+}
+
+.timeline {
+  margin-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.timelineRow {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr) auto;
+  gap: 12px 36px;
+  align-items: baseline;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.period {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+
+.roleTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.company {
+  margin-top: 4px;
+  font-size: 0.96rem;
+  color: var(--ink-body);
+}
+
+.roleSummary {
+  margin-top: 10px;
+  max-width: 54ch;
+  color: var(--ink-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.domainTag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+/* ---------- About & Outside of Code ---------- */
+.aboutGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+  gap: clamp(36px, 6vw, 80px);
+  margin-top: clamp(28px, 4vw, 44px);
+  align-items: start;
+}
+
+.aboutStatement {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.6vw, 2.15rem);
+  font-weight: 400;
+  line-height: 1.28;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.aboutStatementAccent {
+  color: var(--accent);
+}
+
+.aboutCopy {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: var(--ink-body);
+  font-size: 1rem;
+  line-height: 1.72;
+  max-width: 54ch;
+}
+
+.aboutGraphic {
+  margin-top: 32px;
+  max-width: 420px;
+}
+
+.outsidePanel {
+  border-top: 1px solid var(--line);
+}
+
+.outsideLabel {
+  display: block;
+  padding-block: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.outsideRow {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.outsideTitle {
+  font-family: var(--font-display);
+  font-size: 1.22rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.outsideDesc {
+  margin-top: 4px;
+  color: var(--ink-body);
+  font-size: 0.95rem;
+  line-height: 1.58;
+}
+
+.outsideLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 2px;
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.outsideLink:hover {
+  color: var(--accent);
+}
+
+/* ---------- Notes ---------- */
+.notesBand {
+  padding-block: clamp(48px, 6vw, 76px);
+}
+
+.notesList {
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.noteRow {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr) auto;
+  gap: 10px 28px;
+  align-items: baseline;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.noteTopic {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.noteTitle {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.noteSummary {
+  margin-top: 4px;
+  color: var(--ink-body);
+  font-size: 0.94rem;
+  line-height: 1.6;
+  max-width: 56ch;
+}
+
+.noteAction {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  white-space: nowrap;
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.noteAction:hover {
+  color: var(--accent);
+}
+
+/* ---------- Contact & Footer ---------- */
+.contact {
+  padding-top: clamp(64px, 9vw, 112px);
+  padding-bottom: clamp(44px, 6vw, 72px);
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--line);
+}
+
+.contactHeadline {
+  margin-top: 14px;
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 7.6vw, 6.2rem);
+  font-weight: 600;
+  line-height: 0.94;
+  letter-spacing: -0.05em;
+  color: var(--ink);
+}
+
+.contactAccent {
+  color: var(--accent);
+}
+
+.contactGrid {
+  margin-top: clamp(28px, 4vw, 48px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 32px 60px;
+  align-items: start;
+}
+
+.emailBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contactNote {
+  max-width: 44ch;
+  color: var(--ink-body);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.emailLink {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 3vw, 2.2rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 6px;
+  width: fit-content;
+  word-break: break-word;
+  transition: color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.emailLink:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.emailActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+
+.copyBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 20px;
+  background: var(--ink);
+  color: var(--bg);
+  border: 1px solid var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.copyBtn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0b0b0c;
+}
+
+.outlineBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 20px;
+  border: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  transition: border-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease);
+}
+
+.outlineBtn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.socialList {
+  border-top: 1px solid var(--line);
+}
+
+.socialRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  transition: color var(--dur-fast) var(--ease),
+    padding-left var(--dur-fast) var(--ease);
+}
+
+.socialRow:hover {
+  color: var(--accent);
+  padding-left: 8px;
+}
+
+.socialMeta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink-secondary);
+  font-size: 0.74rem;
+}
+
+.footer {
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--line-soft);
+  padding-block: 24px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+}
+
+.footerInner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.footerMark {
+  color: var(--ink);
+}
+
+.footerMark span {
+  color: var(--accent);
+}
+
+.topBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink);
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.topBtn:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 960px) {
+  .aboutGrid,
+  .contactGrid,
+  .timelineRow,
+  .noteRow {
+    grid-template-columns: 1fr;
+  }
+
+  .domainTag {
+    width: fit-content;
+  }
+}
+
+@media (max-width: 560px) {
+  .copyBtn,
+  .outlineBtn {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -120,33 +120,33 @@ export default function JobloomViz() {
           <div className={styles.eventList}>
             <div className={styles.eventRow} style={{ borderLeft: "2px solid #22c55e" }}>
               <div className={styles.eventLeft}>
-                <span className={styles.eventName}>PostgreSQL Job Queue State Machine</span>
+                <span className={styles.eventName}>Distributed Workers, Leases & Heartbeats</span>
               </div>
-              <span className={`${styles.statusBadge} ${styles.statusSuccess}`}>IMPLEMENTED</span>
+              <span className={`${styles.statusBadge} ${styles.statusSuccess}`}>CORE</span>
             </div>
             <div className={styles.eventRow} style={{ borderLeft: "2px solid #22c55e" }}>
               <div className={styles.eventLeft}>
-                <span className={styles.eventName}>HTTP_REQUEST Worker Task Handler</span>
+                <span className={styles.eventName}>Scheduling, Prioritization & Crash Recovery</span>
               </div>
-              <span className={`${styles.statusBadge} ${styles.statusSuccess}`}>IMPLEMENTED</span>
+              <span className={`${styles.statusBadge} ${styles.statusSuccess}`}>CORE</span>
             </div>
-            <div className={styles.eventRow} style={{ borderLeft: "2px solid #71717a" }}>
+            <div className={styles.eventRow} style={{ borderLeft: "2px solid #22c55e" }}>
               <div className={styles.eventLeft}>
-                <span className={styles.eventName}>Distributed Worker Leases & Heartbeats</span>
+                <span className={styles.eventName}>Exponential Backoff, Idempotency & Cancellation</span>
               </div>
-              <span className={`${styles.statusBadge} ${styles.statusNeutral}`}>PLANNED</span>
+              <span className={`${styles.statusBadge} ${styles.statusSuccess}`}>CORE</span>
             </div>
-            <div className={styles.eventRow} style={{ borderLeft: "2px solid #71717a" }}>
+            <div className={styles.eventRow} style={{ borderLeft: "2px solid #22c55e" }}>
               <div className={styles.eventLeft}>
-                <span className={styles.eventName}>Exponential Backoff & Dead-Letter Queues</span>
+                <span className={styles.eventName}>Dead-Letter Queues & Job Replay</span>
               </div>
-              <span className={`${styles.statusBadge} ${styles.statusNeutral}`}>PLANNED</span>
+              <span className={`${styles.statusBadge} ${styles.statusSuccess}`}>CORE</span>
             </div>
-            <div className={styles.eventRow} style={{ borderLeft: "2px solid #71717a" }}>
+            <div className={styles.eventRow} style={{ borderLeft: "2px solid #22c55e" }}>
               <div className={styles.eventLeft}>
-                <span className={styles.eventName}>Priority Scheduling & Cron Triggers</span>
+                <span className={styles.eventName}>Workflow & DAG-Based Job Orchestration</span>
               </div>
-              <span className={`${styles.statusBadge} ${styles.statusNeutral}`}>PLANNED</span>
+              <span className={`${styles.statusBadge} ${styles.statusSuccess}`}>CORE</span>
             </div>
           </div>
         )}
